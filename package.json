@@ -1,0 +1,18 @@
+{
+  "name": "skipping-stones",
+  "version": "2.1.0",
+  "private": true,
+  "description": "A quiet stone-skipping game. One lake, one hand. Tests drive the real game headlessly.",
+  "scripts": {
+    "test": "node tests/run-all.js",
+    "test:core": "node tests/core.test.js",
+    "test:physics": "node tests/physics.test.js",
+    "test:competition": "node tests/competition.test.js",
+    "test:world": "node tests/world.test.js",
+    "test:shots": "node tests/shots.test.js",
+    "serve": "python3 -m http.server 8741"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
